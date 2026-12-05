@@ -35,10 +35,35 @@ a {
     font-weight: 600;
     transition: all 0.2s ease;
 }
-
 .nav-item:hover {
     transform: translateY(-3px);
     text-shadow: 0px 0px 10px var(--text-shadow);
+}
+.nav details {
+    align-self: center;
+    display: none;
+}
+.nav details summary {
+    font-weight: 600;
+}
+.nav details summary::marker {
+    content: "☰ ";
+}
+.nav details[open] summary::marker {
+    content: "✕ ";
+}
+.nav details summary:hover {
+    transform: translateY(-3px);
+    text-shadow: 0px 0px 10px var(--text-shadow);
+    cursor: pointer;
+}
+@media (max-width: 520px) {
+    .nav-item-laptop {
+        display: none;
+    }
+    .nav details {
+        display: block;
+    }
 }
 
 .title-card {
