@@ -14,7 +14,8 @@ body {
   font-variation-settings:
     "MONO" 1;
     background-color: var(--primary-bg);
-    color: var(--text-shadow)
+    color: var(--text-shadow);
+    overflow-x: hidden;
 }
 a {
     color: inherit;
@@ -27,7 +28,7 @@ a {
     justify-content: space-evenly;
     border-bottom-left-radius: 10px;
     border-bottom-right-radius: 10px;
-    box-shadow: 0px 0px 40px 2px rgba(229, 229, 229, 0.5);
+    box-shadow: 0px 0px 40px 2px rgba(229, 229, 229, 0.4);
 
 }
 .nav-item {
@@ -38,4 +39,39 @@ a {
 .nav-item:hover {
     transform: translateY(-3px);
     text-shadow: 0px 0px 10px var(--text-shadow);
+}
+
+.title-card {
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+    background-image: url(images/finalnebulastarbanner.webp); /*eventually turn this into a randomizer*/
+    background-position: center;
+    background-size: cover;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+.title-card .heading-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.title-card button {
+    text-align: center;
+    padding: 15px;
+    border-radius: 100px;
+    border: 0px;
+     font-family: "Google Sans Code", monospace;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings:
+    "MONO" 1;
+    color: var(--text-shadow);
+    background-color: rgba(255,255,255, 0.05);
+  transition: all 0.2s;
+}
+.title-card button:hover {
+    box-shadow: 0px 0px 25px 2px rgba(229, 229, 229, 0.4);
+    cursor: pointer;
 }
