@@ -52,106 +52,96 @@ const renders = [
     },
     {
         title: "Halloween Special: Pumpkins 2025",
-        desc: "none",
+        desc: "3 Spooky Pumpkins looking at something.",
         year: "2025",
         img: "empty",
         engine: "EEVEE",
-        collection: "empty",
-        category: "empty",
-        tools: "empty"
+        collection: "none",
+        category: "Props",
+        tools: "Blender 4.5"
         
     },
     {
         title: "The Blue Building",
-        desc: "none",
+        desc: "A blue building in a blue world. How mysterious...",
         year: "2025",
         img: "empty",
         engine: "EEVEE",
-        collection: "empty",
-        category: "empty",
-        tools: "empty"
+        collection: "none",
+        category: "Buildings",
+        tools: "Blender 4.5"
         
     },
     {
         title: "The Dev Computer",
-        desc: "none",
+        desc: "A computer used to write the heaviest of programs.",
         year: "2025",
         img: "empty",
-        engine: "empty",
-        collection: "empty",
-        category: "empty",
-        tools: "empty"
+        engine: "EEVEE",
+        collection: "none",
+        category: "Props",
+        tools: "Blender 4.5"
         
     },
     {
         title: "Hidden Crystals",
-        desc: "none",
+        desc: "3 shiny crystals in a dark cave. Credit to Levi Magony for the tutorial.",
         year: "2025",
         img: "empty",
-        engine: "empty",
-        collection: "empty",
-        category: "empty",
-        tools: "empty"
+        engine: "EEVEE",
+        collection: "none",
+        category: "Props",
+        tools: "Blender 4.5"
     },
     {
         title: "Hidden Gems",
-        desc: "none",
+        desc: "Distinct glowing gems in a hidden cave...somewhere",
         year: "2025",
         img: "empty",
-        engine: "empty",
-        collection: "empty",
-        category: "empty",
-        tools: "empty"
-    },
-    {
-        title: "Grass Blocks",
-        desc: "none",
-        year: "2025",
-        img: "empty",
-        engine: "empty",
-        collection: "empty",
-        category: "empty",
-        tools: "empty"
+        engine: "EEVEE",
+        collection: "none",
+        category: "Props",
+        tools: "Blender 4.5"
     },
     {
         title: "Sabers: Mark I",
-        desc: "none",
+        desc: "2 sabers clashing together. Who will win? May The 4th Be With You.",
         year: "2025",
         img: "empty",
-        engine: "empty",
-        collection: "empty",
-        category: "empty",
-        tools: "empty"
+        engine: "EEVEE",
+        collection: "none",
+        category: "Props",
+        tools: "Blender 4.5"
     },
     {
         title: "Blender Soda",
-        desc: "none",
+        desc: "3 refreshing sodas ready to be cracked open by the beach.",
         year: "2025",
         img: "empty",
-        engine: "empty",
-        collection: "empty",
-        category: "empty",
-        tools: "empty"
+        engine: "EEVEE",
+        collection: "none",
+        category: "Props",
+        tools: "Blender 4.5"
     },
     {
         title: "Mango Juice Box",
-        desc: "none",
+        desc: "A floating juice box with some nice fresh mangoes.",
         year: "2026",
         img: "empty",
-        engine: "empty",
-        collection: "empty",
-        category: "empty",
-        tools: "empty"
+        engine: "EEVEE",
+        collection: "none",
+        category: "Props",
+        tools: "Blender 4.5"
     },
     {
         title: "Dark Telephone Booth",
-        desc: "none",
+        desc: "A mysterious booth with a caller on the other end.",
         year: "2026",
         img: "empty",
-        engine: "empty",
+        engine: "EEVEE",
         collection: "empty",
-        category: "empty",
-        tools: "empty"
+        category: "Props",
+        tools: "Blender 4.5"
     },
     {
         title: "Nebula Star",
@@ -175,33 +165,23 @@ const renders = [
     },
     {
         title: "Mysterious Icy Planet",
-        desc: "none",
+        desc: "A planet stranded in the middle of nowhere.",
         year: "2026",
         img: "empty",
-        engine: "empty",
-        collection: "empty",
-        category: "empty",
-        tools: "empty"
-    },
-    {
-        title: "Grass Blocks",
-        desc: "none",
-        year: "2026",
-        img: "empty",
-        engine: "empty",
-        collection: "empty",
-        category: "empty",
-        tools: "empty"
+        engine: "EEVEE",
+        collection: "none",
+        category: "Space",
+        tools: "Blender 4.5"
     },
     {
         title: "Vending Machine",
-        desc: "none",
+        desc: "A nice vending machine stocked with everyone's favorite snacks and drinks.",
         year: "2026",
         img: "empty",
-        engine: "empty",
-        collection: "empty",
-        category: "empty",
-        tools: "empty"
+        engine: "EEVEE",
+        collection: "none",
+        category: "Props",
+        tools: "Blender 4.5"
     },
 ];
 
