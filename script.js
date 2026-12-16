@@ -1,5 +1,5 @@
 // generate random images for the title card
-const lst_img_card = ["images/finalnebulastarbanner.webp", "images/finalnebulastar.webp"];
+const lst_img_card = ["images/finalnebulastarbanner.webp", "images/finalnebulastar.webp", "images/finalicyplanet.webp"];
 
 document.addEventListener('DOMContentLoaded', function() {
     const title_card_img = document.getElementById('title-card');
