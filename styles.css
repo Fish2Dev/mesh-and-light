@@ -1,3 +1,5 @@
+/*fix responsiveness with homepage title and tagline on small screens*/
+
 :root {
     --primary-bg: #0f0f0f;
     --secondary-bg: #0d172b;
@@ -130,17 +132,32 @@ a {
     align-items: center;
     gap: 1em;
 }
-#view-renders {
+.view-all {
     text-align: center; 
     color: var(--text-shadow);
     transition: all 0.3s;
 }
-#view-renders:hover {
+.view-all:hover {
     cursor: pointer;
     color: var(--accent)
+}
+.latest-news {
+    margin: 10px;
+    padding: 10px;
+}
+.news-img {
+    width: 100%;
+    aspect-ratio: 5 / 1;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 10px;
 }
 @media (max-width: 685px) {
     .latest {
         flex-direction: column;
+    }
+    .news-img {
+        aspect-ratio: 5 / 2;
     }
 }
