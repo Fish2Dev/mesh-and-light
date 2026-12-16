@@ -130,6 +130,15 @@ a {
     align-items: center;
     gap: 1em;
 }
+#view-renders {
+    text-align: center; 
+    color: var(--text-shadow);
+    transition: all 0.3s;
+}
+#view-renders:hover {
+    cursor: pointer;
+    color: var(--accent)
+}
 @media (max-width: 685px) {
     .latest {
         flex-direction: column;

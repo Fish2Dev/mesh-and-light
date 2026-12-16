@@ -185,4 +185,12 @@ const renders = [
     },
 ];
 
-const news_posts = [];
+const news_posts = [
+    {
+        // img below is a sample img for now
+        img: "images/finalvendingmachine.webp",
+        title: "test",
+        date: "1/1/1111",
+        desc: "This is some cool sample text. This is some cool sample text. This is some cool sample text. This is some cool sample text. This is some cool sample text.",
+    }
+];

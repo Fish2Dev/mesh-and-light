@@ -28,3 +28,20 @@ for (const render of latest_three) {
 }
 
 latest_container.innerHTML = render_cards_html;
+
+// generate latest news
+const latest_n_container = document.getElementById("latest-n");
+const latest_n = news_posts.slice(-1)[0];
+
+let render_news_html = '';
+
+render_news_html += `
+    <div class="latest-news">
+        <div class="news-img" style="background-image: url('${latest_n.img}');"></div>
+        <h2 class="news-title">${latest_n.title}</h2>
+        <h4 class="news-date">${latest_n.date}</h4>
+        <p class="news-desc">${latest_n.desc}</p>
+    </div>
+    `;
+
+latest_n_container.innerHTML = render_news_html;
