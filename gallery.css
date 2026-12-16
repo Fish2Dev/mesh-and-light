@@ -65,3 +65,43 @@ a {
         display: block;
     }
 }
+
+#gallery-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 10px;
+}
+.render-card {
+    flex: 0 0 calc((100% - (20px * 2)) / 3);
+    box-sizing: border-box;
+    border: 1.5px solid white;
+    border-radius: 7.5px;
+    display: flex;
+    flex-direction: column;
+    transition: all 0.3s;
+}
+@media (max-width: 800px) {
+    .render-card{
+        gap: 10px;
+        flex: 0 0 calc((100% - (10px * 2)) / 2);
+    }
+}
+@media (max-width: 600px) {
+    .render-card{
+        gap: 0;
+        flex: 0 0 calc((100% - (0px * 2)) / 1);
+    }
+}
+.render-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0px 0px 35px 2px rgba(229, 229, 229, 0.5);
+}
+.render-card .render-preview {
+    width: 100%;
+    height: 250px;
+    border-radius: 7.5px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
