@@ -80,6 +80,7 @@ a {
     display: flex;
     flex-direction: column;
     transition: all 0.3s;
+    padding: 10px;
 }
 @media (max-width: 800px) {
     .render-card{
@@ -104,4 +105,18 @@ a {
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
+}
+.render-card .render-tags {
+    font-weight: 200;
+    display: flex;
+    gap: 1em;
+}
+#load-more {
+    text-align: center; 
+    color: var(--text-shadow);
+    transition: all 0.3s;
+}
+#load-more:hover {
+    cursor: pointer;
+    color: var(--accent)
 }
