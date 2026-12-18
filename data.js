@@ -189,8 +189,36 @@ const news_posts = [
     {
         // img below is a sample img for now
         img: "images/finalvendingmachine.webp",
-        title: "Test News 1",
+        title: "News Post 1",
         date: "1/1/1111",
         desc: "This is some cool sample text. This is some cool sample text. This is some cool sample text. This is some cool sample text. This is some cool sample text.",
     }
 ];
+
+const collections = [
+    {
+        title: "Collection 1",
+        desc: "This is some cool sample text. This is some cool sample text. This is some cool sample text. This is some cool sample text. This is some cool sample text.",
+        img_banner: "images/finalnebulastarbanner.webp",
+        renders: [
+            {
+                order: "1",
+                title: "Render 1",
+                img: "images/finalicyplanet.webp"
+            },
+
+            {
+                order: "2",
+                title: "Render 2",
+                img: "images/finalicyplanet.webp"
+            },
+
+            {
+                order: "3",
+                title: "Render 3",
+                img: "images/finalicyplanet.webp"
+            },
+        ]
+
+    }
+]
