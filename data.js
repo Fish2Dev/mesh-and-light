@@ -206,19 +206,22 @@ const collections = [
                 title: "Render 1",
                 img: "images/finalicyplanet.webp"
             },
-
             {
                 order: "2",
                 title: "Render 2",
                 img: "images/finalicyplanet.webp"
             },
-
             {
                 order: "3",
                 title: "Render 3",
                 img: "images/finalicyplanet.webp"
             },
+            {
+                order: "4",
+                title: "Render 4",
+                img: "images/finalicyplanet.webp"
+            },
         ]
 
-    }
+    },
 ]
