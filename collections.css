@@ -108,6 +108,7 @@ a {
     border-radius: 100px;
     border: 1px solid white;
     transition: all 0.2s;
+    margin: 20px;
 }
 .collection .collect-details[open] {
     width: 100%;
@@ -129,11 +130,19 @@ a {
     display: flex;
     align-items: center;
     justify-content: space-around;
+    background-color: rgba(255,255,255, 0.05);
+    border-radius: 10px;
+    padding: 20px;
+    border: 1px solid white;
 }
 .collection .collect-render {
     display: flex;
     flex-direction: column;
     gap: 15px;
+    transition: all 0.2s;
+}
+.collection .collect-render:hover {
+    transform: scale(1.05);
 }
 .collection .collect-render .collect-render-img {
     background-size: cover;
@@ -145,4 +154,13 @@ a {
 }
 .collection .collect-render * {
     margin: 0;
+}
+#load-more {
+    text-align: center; 
+    color: var(--text-shadow);
+    transition: all 0.3s;
+}
+#load-more:hover {
+    cursor: pointer;
+    color: var(--accent)
 }

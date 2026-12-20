@@ -26,22 +26,21 @@ function render_collections() {
                 <div class="collect-renders-container">
                     <div class="collect-render">
                         <div class="collect-render-img" style="background-image: url(${collection.renders[0].img});"></div>
-                        <p class="collect-render-order">${collection.renders[0].order}</p>
                         <h2 class="collect-render-title">${collection.renders[0].title}</h2>
                     </div>
+                    <p>⬤-★</p>
                     <div class="collect-render">
                         <div class="collect-render-img" style="background-image: url(${collection.renders[1].img});"></div>
-                        <p class="collect-render-order">${collection.renders[1].order}</p>
                         <h2 class="collect-render-title">${collection.renders[1].title}</h2>
                     </div>
+                    <p>★-★</p>
                     <div class="collect-render">
                         <div class="collect-render-img" style="background-image: url(${collection.renders[2].img});"></div>
-                        <p class="collect-render-order">${collection.renders[2].order}</p>
                         <h2 class="collect-render-title">${collection.renders[2].title}</h2>
                     </div>
+                    <p>★-⬤</p>
                     <div class="collect-render">
                         <div class="collect-render-img" style="background-image: url(${collection.renders[3].img});"></div>
-                        <p class="collect-render-order">${collection.renders[3].order}</p>
                         <h2 class="collect-render-title">${collection.renders[3].title}</h2>
                     </div>
                 </div>
