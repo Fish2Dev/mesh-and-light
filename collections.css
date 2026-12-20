@@ -6,7 +6,7 @@
 
 }
 ::-webkit-scrollbar {
-    width: 20px;
+    width: 15px;
     border-radius: 100px;
 }
 ::-webkit-scrollbar-track {
@@ -101,14 +101,14 @@ a {
 }
 .collection .collect-title {
     margin: 0;
-}
+} 
 .collection .collect-details summary {
     background-color: rgba(255,255,255, 0.05);
     padding: 10px;
     border-radius: 100px;
     border: 1px solid white;
     transition: all 0.2s;
-    margin: 20px;
+    margin-bottom: 20px;
 }
 .collection .collect-details[open] {
     width: 100%;
@@ -134,11 +134,13 @@ a {
     border-radius: 10px;
     padding: 20px;
     border: 1px solid white;
+    flex-wrap: wrap;
 }
 .collection .collect-render {
     display: flex;
     flex-direction: column;
     gap: 15px;
+    flex: 0 0 calc(25% - 15px);
     transition: all 0.2s;
 }
 .collection .collect-render:hover {
@@ -163,4 +165,14 @@ a {
 #load-more:hover {
     cursor: pointer;
     color: var(--accent)
+}
+@media (max-width: 800px) {
+    .collection .collect-render {
+    flex: 0 0 calc(50% - 15px);
+    }
+}
+@media (max-width: 500px) {
+    .collection .collect-render {
+    flex: 0 0 100%;
+    }
 }
