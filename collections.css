@@ -109,6 +109,9 @@ a {
     border: 1px solid white;
     transition: all 0.2s;
 }
+.collection .collect-details[open] {
+    width: 100%;
+}
 .collection .collect-details summary:hover {
     box-shadow: 0px 0px 25px 2px rgba(229, 229, 229, 0.4);
     cursor: pointer;
@@ -118,4 +121,28 @@ a {
 }
 .collection .collect-details[open] summary::marker {
     content: "✧ ";
+}
+.collection .collect-details[open] summary {
+    width: fit-content;
+}
+.collection .collect-renders-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.collection .collect-render {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.collection .collect-render .collect-render-img {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 5px;
+    width: auto;
+    height: 100px;
+}
+.collection .collect-render * {
+    margin: 0;
 }
