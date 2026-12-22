@@ -182,7 +182,7 @@ const news_posts = [
         title: "No News Yet!",
         date: "?/??/????",
         desc: "Nothing new to see here...for now...",
-    }
+    },
 ];
 
 const collections = [

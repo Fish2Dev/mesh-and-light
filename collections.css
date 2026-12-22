@@ -80,7 +80,11 @@ a {
         display: block;
     }
 }
-
+#collect-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
 .collection {
     display: flex;
     flex-direction: column;
