@@ -178,10 +178,10 @@ const renders = [
 
 const news_posts = [
     {
-        img: "images/finalwhitecube.webp",
-        title: "No News Yet!",
-        date: "?/??/????",
-        desc: "Nothing new to see here...for now...",
+        img: "images/final-donut.webp",
+        title: "Welcome To The Showcase!",
+        date: "12/22/2026",
+        desc: "Welcome! Take a look around my work. Something new will be popping up soon!",
     },
 ];
 
