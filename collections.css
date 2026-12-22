@@ -102,6 +102,9 @@ a {
 .collection .collect-title {
     margin: 0;
 } 
+.collection .collect-details {
+    backdrop-filter: blur(6px);
+}
 .collection .collect-details summary {
     background-color: rgba(255,255,255, 0.05);
     padding: 10px;
