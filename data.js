@@ -3,9 +3,8 @@ const renders = [
         title: "Stack of Donuts",
         desc: "The first render ever made. A stack of beautiful Blender Guru Donuts.",
         year: "2025",
-        img: "empty",
+        img: "images/final-donut.webp",
         engine: "EEVEE",
-        collection: "none",
         category: "Props",
         tools: "Blender 4.2"
     },
@@ -13,9 +12,8 @@ const renders = [
         title: "Plate of Snacks",
         desc: "The second render ever made. A nice plate of chips, cookies, and cheese.",
         year: "2025",
-        img: "empty",
+        img: "images/finalsnacks.webp",
         engine: "EEVEE",
-        collection: "none",
         category: "Props",
         tools: "Blender 4.2"
     },
@@ -23,9 +21,8 @@ const renders = [
         title: "Grass Blocks",
         desc: "A stack of grass blocks from Minecraft. Looks a little more realistic than usual.",
         year: "2025",
-        img: "empty",
+        img: "images/finalminecraftgrassblocks.webp",
         engine: "EEVEE",
-        collection: "none",
         category: "Enviornment",
         tools: "Blender 4.2, BlendKit "
     },
@@ -33,9 +30,8 @@ const renders = [
         title: "Alchemist Potions",
         desc: "3 mysterious potions laid side by side. Wonder what happens if you drink them?",
         year: "2025",
-        img: "empty",
+        img: "images/finalpotions.webp",
         engine: "EEVEE",
-        collection: "none",
         category: "Props",
         tools: "Blender 4.2"
     },
@@ -43,9 +39,8 @@ const renders = [
         title: "Summer Popsicles",
         desc: "5 refreshing popsicles thrown onto the screen.",
         year: "2025",
-        img: "empty",
+        img: "images/finalpopsicle.webp",
         engine: "EEVEE",
-        collection: "none",
         category: "Props",
         tools: "Blender 4.5"
         
@@ -54,9 +49,8 @@ const renders = [
         title: "Halloween Special: Pumpkins 2025",
         desc: "3 Spooky Pumpkins looking at something.",
         year: "2025",
-        img: "empty",
+        img: "images/finalpumpkins2025.webp",
         engine: "EEVEE",
-        collection: "none",
         category: "Props",
         tools: "Blender 4.5"
         
@@ -65,9 +59,8 @@ const renders = [
         title: "The Blue Building",
         desc: "A blue building in a blue world. How mysterious...",
         year: "2025",
-        img: "empty",
+        img: "images/finallowpolybluebuilding.webp",
         engine: "EEVEE",
-        collection: "none",
         category: "Buildings",
         tools: "Blender 4.5"
         
@@ -76,9 +69,8 @@ const renders = [
         title: "The Dev Computer",
         desc: "A computer used to write the heaviest of programs.",
         year: "2025",
-        img: "empty",
+        img: "images/finaldevcomputer.webp",
         engine: "EEVEE",
-        collection: "none",
         category: "Props",
         tools: "Blender 4.5"
         
@@ -87,9 +79,8 @@ const renders = [
         title: "Hidden Crystals",
         desc: "3 shiny crystals in a dark cave. Credit to Levi Magony for the tutorial.",
         year: "2025",
-        img: "empty",
+        img: "images/finalcrystals.webp",
         engine: "EEVEE",
-        collection: "none",
         category: "Props",
         tools: "Blender 4.5"
     },
@@ -97,9 +88,8 @@ const renders = [
         title: "Hidden Gems",
         desc: "Distinct glowing gems in a hidden cave...somewhere",
         year: "2025",
-        img: "empty",
+        img: "images/finalgems.webp",
         engine: "EEVEE",
-        collection: "none",
         category: "Props",
         tools: "Blender 4.5"
     },
@@ -107,9 +97,8 @@ const renders = [
         title: "Sabers: Mark I",
         desc: "2 sabers clashing together. Who will win? May The 4th Be With You.",
         year: "2025",
-        img: "empty",
+        img: "images/finallightsabers.webp",
         engine: "EEVEE",
-        collection: "none",
         category: "Props",
         tools: "Blender 4.5"
     },
@@ -117,9 +106,8 @@ const renders = [
         title: "Blender Soda",
         desc: "3 refreshing sodas ready to be cracked open by the beach.",
         year: "2025",
-        img: "empty",
+        img: "images/finalsodacans.webp",
         engine: "EEVEE",
-        collection: "none",
         category: "Props",
         tools: "Blender 4.5"
     },
@@ -127,9 +115,8 @@ const renders = [
         title: "Mango Juice Box",
         desc: "A floating juice box with some nice fresh mangoes.",
         year: "2026",
-        img: "empty",
+        img: "images/finaljuiceboximg.webp",
         engine: "EEVEE",
-        collection: "none",
         category: "Props",
         tools: "Blender 4.5"
     },
@@ -137,9 +124,8 @@ const renders = [
         title: "Dark Telephone Booth",
         desc: "A mysterious booth with a caller on the other end.",
         year: "2026",
-        img: "empty",
+        img: "images/finaltelephonebooth.webp",
         engine: "EEVEE",
-        collection: "empty",
         category: "Props",
         tools: "Blender 4.5"
     },
@@ -149,7 +135,6 @@ const renders = [
         year: "2026",
         img: "images/finalnebulastar.webp",
         engine: "EEVEE",
-        collection: "none",
         category: "Space",
         tools: "Blender 4.5"
     },
@@ -159,7 +144,6 @@ const renders = [
         year: "2026",
         img: "images/finalnebulastarbanner.webp",
         engine: "EEVEE",
-        collection: "none",
         category: "Space",
         tools: "Blender 4.5"
     },
@@ -169,7 +153,6 @@ const renders = [
         year: "2026",
         img: "images/finalicyplanet.webp",
         engine: "EEVEE",
-        collection: "none",
         category: "Space",
         tools: "Blender 4.5"
     },
@@ -179,7 +162,6 @@ const renders = [
         year: "2026",
         img: "images/finalvendingmachine.webp",
         engine: "EEVEE",
-        collection: "none",
         category: "Props",
         tools: "Blender 4.5"
     },
