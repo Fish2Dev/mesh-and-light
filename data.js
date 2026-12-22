@@ -165,43 +165,47 @@ const renders = [
         category: "Props",
         tools: "Blender 4.5"
     },
+    {
+        title: "The White Cube",
+        desc: "A white cube. It's definetly <s>hiding</s> ????? something.",
+        year: "2026",
+        img: "images/whitecube.webp",
+        engine: "EEVEE",
+        category: "????",
+        tools: "Blender 5.2"
+    },
 ];
 
 const news_posts = [
     {
-        // img below is a sample img for now
-        img: "images/finalvendingmachine.webp",
-        title: "News Post 1",
-        date: "1/1/1111",
-        desc: "This is some cool sample text. This is some cool sample text. This is some cool sample text. This is some cool sample text. This is some cool sample text.",
+        img: "images/whitecube.webp",
+        title: "No News Yet!",
+        date: "?/??/????",
+        desc: "Nothing new to see here...for now...",
     }
 ];
 
 const collections = [
     {
-        title: "Collection 1",
-        desc: "This is some cool sample text. This is some cool sample text. This is some cool sample text. This is some cool sample text. This is some cool sample text.",
-        img_banner: "images/finalnebulastarbanner.webp",
+        title: "No Collections Yet!",
+        desc: "No new collections to see here...for now...",
+        img_banner: "images/whitecube.webp",
         renders: [
             {
-                order: "1",
-                title: "Render 1",
-                img: "images/finalicyplanet.webp"
+                title: "?????",
+                img: "images/whitecube.webp"
             },
             {
-                order: "2",
-                title: "Render 2",
-                img: "images/finalicyplanet.webp"
+                title: "?????",
+                img: "images/whitecube.webp"
             },
             {
-                order: "3",
-                title: "Render 3",
-                img: "images/finalicyplanet.webp"
+                title: "?????",
+                img: "images/whitecube.webp"
             },
             {
-                order: "4",
-                title: "Render 4",
-                img: "images/finalicyplanet.webp"
+                title: "?????",
+                img: "images/whitecube.webp"
             },
         ]
 
