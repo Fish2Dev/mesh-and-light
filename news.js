@@ -20,7 +20,7 @@ function render_news() {
     render_news_html += `
         <div class="news-post-card">
             <div class="post-img" style="background-image: url(${news_post.img})"></div>
-            <h6 class="post-date">${news_post.date}</h6>
+            <h5 class="post-date">${news_post.date}</h5>
             <h2 class="post-title">${news_post.title}</h2>
             <p class="post-desc">${news_post.desc}</p>
         </div>

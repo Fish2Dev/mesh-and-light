@@ -81,3 +81,43 @@ a {
         display: block;
     }
 }
+
+#header-title {
+    margin-left: 10px;
+}
+
+.news-post-card {
+    display: flex;
+    flex-direction: column;
+    margin-left: 20px;
+}
+.news-post-card .post-img {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    aspect-ratio: 5 / 1;
+    border-radius: 5px;
+    margin: 20px;
+    margin-left: 0;
+    transition: all 0.2s;
+}
+.news-post-card .post-img:hover {
+    transform: scale(1.02);
+}
+.news-post-card .post-date {
+    font-weight: 400;
+}
+@media (max-width: 700px) {
+    .news-post-card .post-img {
+        aspect-ratio: 5 / 2;
+    }
+}
+#load-more {
+    text-align: center; 
+    color: var(--text-shadow);
+    transition: all 0.3s;
+}
+#load-more:hover {
+    cursor: pointer;
+    color: var(--accent)
+}
