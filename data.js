@@ -169,7 +169,7 @@ const renders = [
         title: "The White Cube",
         desc: "A white cube. It's definetly <s>hiding</s> ????? something.",
         year: "2026",
-        img: "images/whitecube.webp",
+        img: "images/finalwhitecube.webp",
         engine: "EEVEE",
         category: "????",
         tools: "Blender 5.2"
@@ -178,7 +178,7 @@ const renders = [
 
 const news_posts = [
     {
-        img: "images/whitecube.webp",
+        img: "images/finalwhitecube.webp",
         title: "No News Yet!",
         date: "?/??/????",
         desc: "Nothing new to see here...for now...",
@@ -189,7 +189,7 @@ const collections = [
     {
         title: "No Collections Yet!",
         desc: "No new collections to see here...for now...",
-        img_banner: "images/whitecube.webp",
+        img_banner: "images/finalwhitecube.webp",
         renders: [
             {
                 title: "?????",
