@@ -135,3 +135,11 @@ a {
     cursor: pointer;
     color: var(--accent)
 }
+
+.footer {
+    text-align: center;
+    padding: 10px;
+    background-color: black;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}

@@ -183,3 +183,11 @@ a {
     flex: 0 0 100%;
     }
 }
+
+.footer {
+    text-align: center;
+    padding: 10px;
+    background-color: black;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}

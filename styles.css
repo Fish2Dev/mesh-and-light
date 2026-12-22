@@ -118,6 +118,7 @@ a {
     text-align: center;
     padding: 15px;
     border-radius: 100px;
+    backdrop-filter: blur(6px);
     border: 1px solid white;
      font-family: "Google Sans Code", monospace;
   font-optical-sizing: auto;
