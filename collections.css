@@ -135,7 +135,6 @@ a {
 }
 .collection .collect-renders-container {
     display: flex;
-    align-items: center;
     justify-content: space-around;
     background-color: rgba(255,255,255, 0.05);
     border-radius: 10px;

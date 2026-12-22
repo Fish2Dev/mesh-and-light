@@ -187,25 +187,73 @@ const news_posts = [
 
 const collections = [
     {
-        title: "No Collections Yet!",
-        desc: "No new collections to see here...for now...",
-        img_banner: "images/finalwhitecube.webp",
+        title: "Cosmos I",
+        desc: "Objects floating in the endless amount of space...",
+        img_banner: "images/finalnebulastarbanner.webp",
         renders: [
             {
-                title: "?????",
-                img: "images/whitecube.webp"
+                title: "Nebula Star",
+                img: "images/finalnebulastar.webp"
+            },
+            {
+                title: "Nebula Star Banner",
+                img: "images/finalnebulastarbanner.webp"
+            },
+            {
+                title: "Mysterious Icy Planet",
+                img: "images/finalicyplanet.webp"
             },
             {
                 title: "?????",
-                img: "images/whitecube.webp"
+                img: "images/emptytemplate.webp"
+            },
+        ]
+
+    },
+    {
+        title: "Hidden Caves",
+        desc: "Cool discoveries found in a cave not so easily found...",
+        img_banner: "images/finalcrystals.webp",
+        renders: [
+            {
+                title: "Hidden Crystals",
+                img: "images/finalcrystals.webp"
+            },
+            {
+                title: "Hidden Gems",
+                img: "images/finalgems.webp"
             },
             {
                 title: "?????",
-                img: "images/whitecube.webp"
+                img: "images/emptytemplate.webp"
             },
             {
                 title: "?????",
-                img: "images/whitecube.webp"
+                img: "images/emptytemplate.webp"
+            },
+        ]
+
+    },
+    {
+        title: "Liminal & Mystery",
+        desc: "Objects that might not be in exactly the right place...",
+        img_banner: "images/finaltelephonebooth.webp",
+        renders: [
+            {
+                title: "The Blue Building",
+                img: "images/finallowpolybluebuilding.webp"
+            },
+            {
+                title: "Dark Telephone Booth",
+                img: "images/finaltelephonebooth.webp"
+            },
+            {
+                title: "The White Cube",
+                img: "images/finalwhitecube.webp"
+            },
+            {
+                title: "?????",
+                img: "images/emptytemplate.webp"
             },
         ]
 
